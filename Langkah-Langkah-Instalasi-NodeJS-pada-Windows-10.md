@@ -47,6 +47,7 @@ Klik next
  
 8. Tunggu beberapa saat
 
+![image](https://user-images.githubusercontent.com/62321692/76936156-01048000-6925-11ea-8700-68a8290cda57.png)
 
 9. Jika telah selesai lanjut dengan klik finish
  
